@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8"><title>Tesla Auth Callback</title></head>
+<body style="font-family:system-ui;padding:2rem">
+<h1>Tesla authorization received</h1>
+<p>Copy the code below and send it to Milo:</p>
+<pre id="code" style="background:#f4f4f4;padding:1rem;word-break:break-all"></pre>
+<script>
+  const p = new URLSearchParams(location.search);
+  document.getElementById('code').textContent = p.get('code') || '(no code in URL)';
+</script>
+</body></html>
