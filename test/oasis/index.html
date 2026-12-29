@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Oasis Detailing Supplies (design preview)</title>
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="data:,">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400..700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/test/oasis/style.css?v=1"></head><body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="top"><div class="wrap"><span class="status"></span><a class="ad" href="https://www.google.com/maps/search/?api=1&query=Oasis+Detailing+Supplies+223+S+Tustin+St+Orange+CA+92866">223 S Tustin St, Orange, CA 92866</a><a href="tel:+18009164731">1-800-916-4731</a></div></div>
+<header><div class="wrap bar"><a href="#home" class="logo" aria-label="Oasis Detailing Supplies, home"><img src="/test/oasis/img/oasis.webp" alt="Oasis" width="640" height="245"><span>Detailing Supplies</span></a>
+<nav aria-label="Main"><a href="#shop">Shop</a><a href="#detailing">Detailing</a><a href="#water">Water station</a><a href="#visit">Visit</a></nav></div></header>
+<main id="main" tabindex="-1">
+
+<section class="view" id="v-home">
+ <div class="wrap hero"><div>
+  <h1>Professional detailing supplies in Orange, California</h1>
+  <p>Oasis has supplied and detailed vehicles across Southern California since 2010. Browse our products and prices, then pick up in store.</p>
+  <p class="acts"><a class="btn" href="#shop" data-all>Shop products</a><a class="btn line" href="#detailing">Book a detail</a></p></div>
+  <img src="/test/oasis/img/front.jpg" alt="The Oasis Detailing Supplies storefront on South Tustin Street" width="2000" height="1333">
+ </div>
+ <div class="fleet" id="fleet"><div class="wrap"><div class="van"><img src="/test/oasis/img/van.webp" alt="Three Oasis detailing vans in a row" width="1300" height="534"><img class="rim f" src="/test/oasis/img/rim.webp" alt=""><img class="rim b" src="/test/oasis/img/rim.webp" alt=""></div><div class="van"><img src="/test/oasis/img/van.webp" alt="" width="1300" height="534"><img class="rim f" src="/test/oasis/img/rim.webp" alt=""><img class="rim b" src="/test/oasis/img/rim.webp" alt=""></div><div class="van"><img src="/test/oasis/img/van.webp" alt="" width="1300" height="534"><img class="rim f" src="/test/oasis/img/rim.webp" alt=""><img class="rim b" src="/test/oasis/img/rim.webp" alt=""></div></div></div>
+ <div class="facts"><dl class="wrap"><div><dt>In business since 2010</dt><dd>More than 15 years of detailing experience</dd></div><div><dt>Authorized MaxShine dealer</dt><dd>We also carry Meguiar’s, Sonax, Dinowax and Finish Renu</dd></div><div><dt>Free local delivery</dt><dd>Within 5 miles, on orders of $75 or more</dd></div></dl></div>
+ <div class="wrap sec"><div class="hd"><h2>Shop by type</h2><a href="#shop" data-all>All products</a></div><div class="cats" id="cats"></div></div>
+ <div class="wrap sec det"><div><h2>Detailing services</h2><p>Six packages, from a ceramic wash to a full ceramic coating, priced by vehicle size.</p><a class="btn" href="#detailing">See what’s included</a></div>
+  <div><table class="pt"><thead><tr><th>Package</th><th>Car</th><th>SUV</th><th>Truck</th></tr></thead><tbody id="mini"></tbody></table></div></div>
+ <div class="pale"><div class="wrap sec water"><img src="/test/oasis/img/tanks.jpg" alt="Purified water tanks inside the Oasis store" width="1200" height="1500" loading="lazy"><div><h2>Spot-free water, 24 hours a day</h2><p>Purified water that dries without mineral spots. Drive up with a tank or jugs of any size and pay at the station.</p><p class="rate"><b>$0.10</b> per gallon</p><a class="btn line" href="#water">How it works</a></div></div></div>
+ <div class="wrap sec"><div class="hd"><h2>What customers say</h2><a href="https://www.yelp.com/biz/oasis-detailing-supplies-orange-3">Oasis on Yelp</a></div><div class="quotes">
+  <blockquote><p>Didn’t try to sell me stuff I didn’t need, but gave me exactly what I needed. Very friendly service. Customer for life.</p><cite>Walter V.</cite></blockquote>
+  <blockquote><p>I drove all the way from Encino to Orange County just to get a special service for my vehicle at Oasis Detailing Supplies and I can honestly say it was worth every mile and penny.</p><cite>Leonel F.</cite></blockquote>
+  <blockquote><p>Second time coming to this store for supplies to clean my car at home — so friendly, helpful, and knowledgeable about their products!</p><cite>Jaime V.</cite></blockquote></div></div>
+</section>
+
+<section class="view" id="v-shop" hidden><div class="wrap page"><h1>Products</h1><p class="sub">See something you need? Call and we’ll set it aside for pickup.</p>
+ <div class="shop"><form class="side" role="search">
+  <label for="q">Search</label><input id="q" type="search" placeholder="Name, brand or code" autocomplete="off">
+  <h2>Type</h2><div class="opts" id="shopTabs" role="group" aria-label="Product type"></div>
+  <label for="brand">Brand</label><select id="brand"><option value="">All brands</option></select></form>
+ <div><div class="res"><p id="count" role="status"></p><label for="sort">Sort by</label><select id="sort"><option value="">Type</option><option value="lo">Price, low to high</option><option value="hi">Price, high to low</option><option value="az">Name</option></select></div><div class="grid" id="shopGrid"></div></div></div>
+</div></section>
+
+<section class="view" id="v-detailing" hidden><div class="wrap page"><h1>Detailing packages</h1><p class="sub">Choose your vehicle to see prices.</p>
+ <div class="seg" id="veh" role="group" aria-label="Vehicle"></div><ul class="board" id="board"></ul></div>
+ <div class="pale" id="book"><div class="wrap sec split2"><div><h2>Request an appointment</h2><p>Send the day and time you’d like, and we’ll contact you to confirm.</p><p>To book by phone, call <a href="tel:+18009164731">1-800-916-4731</a>.</p><p>We serve Orange, Los Angeles and San Bernardino Counties.</p></div>
+ <form id="appt" novalidate><label for="f-pack" class="full">Package<select id="f-pack"></select></label>
+  <label for="f-veh">Vehicle<select id="f-veh"><option>Car</option><option>SUV</option><option>Truck</option></select></label><label for="f-where">Where<select id="f-where"><option>At the Oasis shop</option><option>At my home or work</option></select></label>
+  <label for="f-name">Full name<input id="f-name" autocomplete="name"></label><label for="f-phone">Phone<input id="f-phone" type="tel" autocomplete="tel"></label>
+  <label for="f-day">Day<input id="f-day" type="date"></label><label for="f-time">Time<input id="f-time" type="time"></label>
+  <button class="btn full" type="submit">Request appointment</button><p id="sent" class="full" role="status"></p></form></div></div></section>
+
+<section class="view" id="v-water" hidden><div class="wrap page split2 mid"><div><h1>Spot-free water station</h1><p class="sub">Self-serve purified water at 223 S Tustin St, Orange. Open 24 hours a day, even when the store is closed.</p><p class="rate"><b>$0.10</b> per gallon</p><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Oasis+Detailing+Supplies+223+S+Tustin+St+Orange+CA+92866">Get directions</a></div><img class="ph" src="/test/oasis/img/side.jpg" alt="The water station on the side of the building, with the fill hose beside the door" width="1200" height="1500"></div>
+ <div class="wrap sec"><h2>How to fill up</h2><ol class="steps">
+  <li><img src="/test/oasis/img/side.jpg" alt="" loading="lazy" style="object-position:55% 40%"><h3>1. Park beside the hose</h3><p>Look for the red “Spotfree Water 24/7” sign on the white wall.</p></li>
+  <li><img src="/test/oasis/img/box.jpg" alt="" loading="lazy" style="object-position:50% 45%"><h3>2. Pay at the machine</h3><p>It accepts $1, $5, $10 and $20 bills.</p></li>
+  <li><img src="/test/oasis/img/hose.jpg" alt="" loading="lazy" style="object-position:30% 45%"><h3>3. Fill your tank or jugs</h3><p>Any size works. Follow the instructions on the machine.</p></li></ol>
+  <p class="or"><a href="https://www.youtube.com/watch?v=s_3Y9Q9MHXg">Watch the video guide</a></p></div>
+ <div class="pale"><div class="wrap sec split2"><h2>Why spot-free water dries clean</h2><div><p>Tap water carries dissolved minerals such as calcium and magnesium. When it dries, they stay behind as spots, especially on dark paint and glass.</p><p>Our water goes through reverse osmosis and deionization to remove those minerals. It is safe on paint, glass and trim.</p><p>Need a tank? <a href="#shop" data-cat="tanks">See water tanks from $255</a>.</p></div></div></div></section>
+
+<section class="view" id="v-visit" hidden><div class="wrap page split2"><div><h1>Visit the store</h1><p class="sub">223 S Tustin St<br>Orange, CA 92866</p><table class="hours"><tbody><tr><th>Monday to Thursday</th><td>7:30 AM – 5:00 PM</td></tr><tr><th>Friday</th><td>7:00 AM – 5:00 PM</td></tr><tr><th>Saturday</th><td>7:30 AM – 4:00 PM</td></tr><tr><th>Sunday</th><td>Closed</td></tr><tr><th>Water station</th><td>Open 24 hours, every day</td></tr></tbody></table><p class="acts"><a class="btn" href="https://www.google.com/maps/search/?api=1&query=Oasis+Detailing+Supplies+223+S+Tustin+St+Orange+CA+92866">Get directions</a><a class="btn line" href="tel:+18009164731">Call 1-800-916-4731</a></p><p>Local number: <a href="tel:+17143633556">714-363-3556</a></p></div><img class="ph" src="/test/oasis/img/front2.jpg" alt="Front of the Oasis store, seen from the parking lot" width="1516" height="1500"></div></section>
+</main>
+<footer><div class="wrap"><div class="logo"><img src="/test/oasis/img/oasis-white.webp" alt="Oasis" width="640" height="245"><span>Detailing Supplies</span></div>
+ <p>223 S Tustin St<br>Orange, CA 92866<br><a href="tel:+18009164731">1-800-916-4731</a><br><a href="tel:+17143633556">714-363-3556</a></p>
+ <p>Mon to Thu, 7:30 AM – 5:00 PM<br>Fri, 7:00 AM – 5:00 PM<br>Sat, 7:30 AM – 4:00 PM<br>Water station, 24 hours</p>
+ <p class="soc"><a href="https://www.facebook.com/oasisdetailingsupplies/">Facebook</a><a href="https://www.instagram.com/oasisdetailingsuppliesinc/">Instagram</a><a href="https://www.tiktok.com/@oasisdetailingsupplies">TikTok</a><a href="https://www.youtube.com/channel/UCeRoeXyDPKfJQIlPRWvPkFg">YouTube</a><a href="https://www.yelp.com/biz/oasis-detailing-supplies-orange-3">Yelp</a></p>
+ <p class="fine">“Believe in the Lord Jesus, and you will be saved — you and your household.” Acts 16:31</p><p class="fine">Design preview. This is not the live store site. Prices are copied from the current site and may change.</p></div></footer>
+<dialog id="dlg" aria-labelledby="d-n"><button class="x" aria-label="Close">×</button><div id="d-img"></div><div><p id="d-b"></p><h2 id="d-n"></h2><p id="d-p"></p><p id="d-d"></p><p>Call and we’ll set it aside for pickup.</p><a class="btn" href="tel:+18009164731">Call 1-800-916-4731</a></div></dialog>
+<script src="/test/oasis/app.js?v=1"></script>
+</body></html>
